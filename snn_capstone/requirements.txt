@@ -1,0 +1,12 @@
+# Direct dependencies — install these to run the notebooks.
+brian2>=2.6.0
+numpy>=1.24,<2
+scipy>=1.10
+matplotlib>=3.7
+pandas>=2.0
+jupyterlab>=4.0
+ipykernel>=7.0
+
+# Optional: PyRhO 4-state ChR2 model.
+# Falls back to built-in ODEs (network/optogenetics.py) if unavailable.
+pyrho

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Brian2 binary state files (large, reproducible from checkpoints)
+*.b2
+
+# Simulation logs (contain system-local paths)
+*.log
+
+# Node (unrelated tooling artifacts)
+node_modules/
+package.json
+package-lock.json
+
+# Environment / secrets
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db

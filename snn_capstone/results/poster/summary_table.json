@@ -1,0 +1,26 @@
+[
+  {
+    "condition": "A \u2014 Passive STDP",
+    "final_acc": 0.8500000000000002,
+    "trials_to_70": 40,
+    "auc_per_trial": 0.6766,
+    "w_mean": 0.6815,
+    "bimodality": 0.3571
+  },
+  {
+    "condition": "B \u2014 Opto +10 ms (LTD)",
+    "final_acc": 0.8000000000000002,
+    "trials_to_70": 40,
+    "auc_per_trial": 0.7327,
+    "w_mean": 0.6277,
+    "bimodality": 0.2143
+  },
+  {
+    "condition": "C \u2014 Opto +25 ms (LTP)",
+    "final_acc": 0.8500000000000003,
+    "trials_to_70": 104,
+    "auc_per_trial": 0.6206,
+    "w_mean": 0.7206,
+    "bimodality": 0.4524
+  }
+]
